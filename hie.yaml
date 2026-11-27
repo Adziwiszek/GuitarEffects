@@ -1,0 +1,12 @@
+cradle:
+  cabal:
+    - path: "./src"
+      component: "lib:GuitarEffects"
+    - path: "./tests/doctests.hs"
+      component: "GuitarEffects:doctests"
+    - path: "./tests"
+      component: "GuitarEffects:test-library"
+    - path: "./bin/Clashi.hs"
+      component: "GuitarEffects:exe:clashi"
+    - path: "./bin/Clash.hs"
+      component: "GuitarEffects:exe:clash"
