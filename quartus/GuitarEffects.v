@@ -63,15 +63,19 @@ module GuitarEffects (
   audio_module u0 (
       .clk_clk                                  (CLOCK_50),
       .reset_reset_n                            (~KEY[0]),
+
       .audio_0_avalon_left_channel_source_ready (left_source_ready),
       .audio_0_avalon_left_channel_source_data  (left_source_data),
       .audio_0_avalon_left_channel_source_valid (left_source_valid),
+
       .audio_0_avalon_right_channel_source_ready(right_source_ready),
       .audio_0_avalon_right_channel_source_data (right_source_data),
       .audio_0_avalon_right_channel_source_valid(right_source_valid),
+
       .audio_0_avalon_left_channel_sink_data    (left_source_data),
       .audio_0_avalon_left_channel_sink_valid   (left_source_valid),
       .audio_0_avalon_left_channel_sink_ready   (left_source_ready),
+
       .audio_0_avalon_right_channel_sink_data   (right_source_data),
       .audio_0_avalon_right_channel_sink_valid  (right_source_valid),
       .audio_0_avalon_right_channel_sink_ready  (right_source_ready)
