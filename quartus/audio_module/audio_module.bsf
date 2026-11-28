@@ -1,0 +1,168 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 2025  Altera Corporation. All rights reserved.
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, the Altera Quartus Prime License Agreement,
+the Altera IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Altera and sold by Altera or its authorized distributors.  Please
+refer to the Altera Software License Subscription Agreements 
+on the Quartus Prime software download page.
+*/
+(header "symbol" (version "1.1"))
+(symbol
+	(rect 0 0 608 288)
+	(text "audio_module" (rect 264 -1 318 11)(font "Arial" (font_size 10)))
+	(text "inst" (rect 8 272 20 284)(font "Arial" ))
+	(port
+		(pt 0 72)
+		(input)
+		(text "audio_0_avalon_left_channel_sink_data[23..0]" (rect 0 0 184 12)(font "Arial" (font_size 8)))
+		(text "audio_0_avalon_left_channel_sink_data[23..0]" (rect 4 61 268 72)(font "Arial" (font_size 8)))
+		(line (pt 0 72)(pt 256 72)(line_width 3))
+	)
+	(port
+		(pt 0 88)
+		(input)
+		(text "audio_0_avalon_left_channel_sink_valid" (rect 0 0 160 12)(font "Arial" (font_size 8)))
+		(text "audio_0_avalon_left_channel_sink_valid" (rect 4 77 232 88)(font "Arial" (font_size 8)))
+		(line (pt 0 88)(pt 256 88)(line_width 1))
+	)
+	(port
+		(pt 608 72)
+		(input)
+		(text "audio_0_avalon_left_channel_source_ready" (rect 0 0 178 12)(font "Arial" (font_size 8)))
+		(text "audio_0_avalon_left_channel_source_ready" (rect 384 61 624 72)(font "Arial" (font_size 8)))
+		(line (pt 608 72)(pt 336 72)(line_width 1))
+	)
+	(port
+		(pt 0 144)
+		(input)
+		(text "audio_0_avalon_right_channel_sink_data[23..0]" (rect 0 0 188 12)(font "Arial" (font_size 8)))
+		(text "audio_0_avalon_right_channel_sink_data[23..0]" (rect 4 133 274 144)(font "Arial" (font_size 8)))
+		(line (pt 0 144)(pt 256 144)(line_width 3))
+	)
+	(port
+		(pt 0 160)
+		(input)
+		(text "audio_0_avalon_right_channel_sink_valid" (rect 0 0 165 12)(font "Arial" (font_size 8)))
+		(text "audio_0_avalon_right_channel_sink_valid" (rect 4 149 238 160)(font "Arial" (font_size 8)))
+		(line (pt 0 160)(pt 256 160)(line_width 1))
+	)
+	(port
+		(pt 608 144)
+		(input)
+		(text "audio_0_avalon_right_channel_source_ready" (rect 0 0 182 12)(font "Arial" (font_size 8)))
+		(text "audio_0_avalon_right_channel_source_ready" (rect 379 133 625 144)(font "Arial" (font_size 8)))
+		(line (pt 608 144)(pt 336 144)(line_width 1))
+	)
+	(port
+		(pt 0 216)
+		(input)
+		(text "clk_clk" (rect 0 0 27 12)(font "Arial" (font_size 8)))
+		(text "clk_clk" (rect 4 205 46 216)(font "Arial" (font_size 8)))
+		(line (pt 0 216)(pt 256 216)(line_width 1))
+	)
+	(port
+		(pt 0 256)
+		(input)
+		(text "reset_reset_n" (rect 0 0 56 12)(font "Arial" (font_size 8)))
+		(text "reset_reset_n" (rect 4 245 82 256)(font "Arial" (font_size 8)))
+		(line (pt 0 256)(pt 256 256)(line_width 1))
+	)
+	(port
+		(pt 0 104)
+		(output)
+		(text "audio_0_avalon_left_channel_sink_ready" (rect 0 0 166 12)(font "Arial" (font_size 8)))
+		(text "audio_0_avalon_left_channel_sink_ready" (rect 4 93 232 104)(font "Arial" (font_size 8)))
+		(line (pt 0 104)(pt 256 104)(line_width 1))
+	)
+	(port
+		(pt 608 88)
+		(output)
+		(text "audio_0_avalon_left_channel_source_data[23..0]" (rect 0 0 195 12)(font "Arial" (font_size 8)))
+		(text "audio_0_avalon_left_channel_source_data[23..0]" (rect 361 77 637 88)(font "Arial" (font_size 8)))
+		(line (pt 608 88)(pt 336 88)(line_width 3))
+	)
+	(port
+		(pt 608 104)
+		(output)
+		(text "audio_0_avalon_left_channel_source_valid" (rect 0 0 172 12)(font "Arial" (font_size 8)))
+		(text "audio_0_avalon_left_channel_source_valid" (rect 390 93 630 104)(font "Arial" (font_size 8)))
+		(line (pt 608 104)(pt 336 104)(line_width 1))
+	)
+	(port
+		(pt 0 176)
+		(output)
+		(text "audio_0_avalon_right_channel_sink_ready" (rect 0 0 171 12)(font "Arial" (font_size 8)))
+		(text "audio_0_avalon_right_channel_sink_ready" (rect 4 165 238 176)(font "Arial" (font_size 8)))
+		(line (pt 0 176)(pt 256 176)(line_width 1))
+	)
+	(port
+		(pt 608 160)
+		(output)
+		(text "audio_0_avalon_right_channel_source_data[23..0]" (rect 0 0 200 12)(font "Arial" (font_size 8)))
+		(text "audio_0_avalon_right_channel_source_data[23..0]" (rect 356 149 638 160)(font "Arial" (font_size 8)))
+		(line (pt 608 160)(pt 336 160)(line_width 3))
+	)
+	(port
+		(pt 608 176)
+		(output)
+		(text "audio_0_avalon_right_channel_source_valid" (rect 0 0 177 12)(font "Arial" (font_size 8)))
+		(text "audio_0_avalon_right_channel_source_valid" (rect 385 165 631 176)(font "Arial" (font_size 8)))
+		(line (pt 608 176)(pt 336 176)(line_width 1))
+	)
+	(drawing
+		(text "audio_0_avalon_left_channel_sink" (rect 55 43 302 99)(font "Arial" (color 128 0 0)(font_size 9)))
+		(text "data" (rect 261 67 546 144)(font "Arial" (color 0 0 0)))
+		(text "valid" (rect 261 83 552 176)(font "Arial" (color 0 0 0)))
+		(text "ready" (rect 261 99 552 208)(font "Arial" (color 0 0 0)))
+		(text "audio_0_avalon_left_channel_source" (rect 337 43 878 99)(font "Arial" (color 128 0 0)(font_size 9)))
+		(text "ready" (rect 308 67 646 144)(font "Arial" (color 0 0 0)))
+		(text "data" (rect 315 83 654 176)(font "Arial" (color 0 0 0)))
+		(text "valid" (rect 313 99 656 208)(font "Arial" (color 0 0 0)))
+		(text "audio_0_avalon_right_channel_sink" (rect 48 115 294 243)(font "Arial" (color 128 0 0)(font_size 9)))
+		(text "data" (rect 261 139 546 288)(font "Arial" (color 0 0 0)))
+		(text "valid" (rect 261 155 552 320)(font "Arial" (color 0 0 0)))
+		(text "ready" (rect 261 171 552 352)(font "Arial" (color 0 0 0)))
+		(text "audio_0_avalon_right_channel_source" (rect 337 115 884 243)(font "Arial" (color 128 0 0)(font_size 9)))
+		(text "ready" (rect 308 139 646 288)(font "Arial" (color 0 0 0)))
+		(text "data" (rect 315 155 654 320)(font "Arial" (color 0 0 0)))
+		(text "valid" (rect 313 171 656 352)(font "Arial" (color 0 0 0)))
+		(text "clk" (rect 241 187 500 387)(font "Arial" (color 128 0 0)(font_size 9)))
+		(text "clk" (rect 261 211 540 432)(font "Arial" (color 0 0 0)))
+		(text "reset" (rect 227 227 484 467)(font "Arial" (color 128 0 0)(font_size 9)))
+		(text "reset_n" (rect 261 251 564 512)(font "Arial" (color 0 0 0)))
+		(text " audio_module " (rect 547 272 1178 554)(font "Arial" ))
+		(line (pt 256 32)(pt 336 32)(line_width 1))
+		(line (pt 336 32)(pt 336 272)(line_width 1))
+		(line (pt 256 272)(pt 336 272)(line_width 1))
+		(line (pt 256 32)(pt 256 272)(line_width 1))
+		(line (pt 257 52)(pt 257 108)(line_width 1))
+		(line (pt 258 52)(pt 258 108)(line_width 1))
+		(line (pt 335 52)(pt 335 108)(line_width 1))
+		(line (pt 334 52)(pt 334 108)(line_width 1))
+		(line (pt 257 124)(pt 257 180)(line_width 1))
+		(line (pt 258 124)(pt 258 180)(line_width 1))
+		(line (pt 335 124)(pt 335 180)(line_width 1))
+		(line (pt 334 124)(pt 334 180)(line_width 1))
+		(line (pt 257 196)(pt 257 220)(line_width 1))
+		(line (pt 258 196)(pt 258 220)(line_width 1))
+		(line (pt 257 236)(pt 257 260)(line_width 1))
+		(line (pt 258 236)(pt 258 260)(line_width 1))
+		(line (pt 0 0)(pt 608 0)(line_width 1))
+		(line (pt 608 0)(pt 608 288)(line_width 1))
+		(line (pt 0 288)(pt 608 288)(line_width 1))
+		(line (pt 0 0)(pt 0 288)(line_width 1))
+	)
+)
