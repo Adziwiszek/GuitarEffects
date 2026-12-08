@@ -89,3 +89,8 @@ PLLJ_PLLSPE_INFO.txt
 .qsys_edit/
 c5_pin_model_dump.txt
 GuitarEffects_assignment_defaults.qdf
+
+# tests, verilator
+*.wav
+*.vcd
+*/obj_dir/
