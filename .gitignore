@@ -94,3 +94,4 @@ GuitarEffects_assignment_defaults.qdf
 *.wav
 *.vcd
 */obj_dir/
+*/build/
