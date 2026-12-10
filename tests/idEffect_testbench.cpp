@@ -84,11 +84,12 @@ int main(int argc, char *argv[]) {
 
   int samp, out;
   for (int i = 0; i < SAMPLES; i++) {
-    samp = 1024 + 1024 * sample(i);
+    samp = 1024 * sample(i);
     dut->DATAIN = samp;
     tick();
     out = dut->DATAOUT;
-    printf("%d %d\n", (out >> 8) & 255, out & 255);
+    //printf("%d %d\n", (out >> 8) & 255, out & 255);
+    printf("%d\n", out);
 
     pcm.push_back((int16_t)((out - 1024) * 16));
   }
