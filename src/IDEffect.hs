@@ -7,15 +7,15 @@ import Clash.Prelude
 createDomain vSystem{vName="Dom50", vPeriod=hzToPeriod 50e6}
 
 topEntity ::
-  Clock Dom50 ->
-  Reset Dom50 ->
-  Enable Dom50 ->
-  Signal Dom50 (Unsigned 24) ->
-  Signal Dom50 (Unsigned 1) ->
-  Signal Dom50 (Unsigned 1) ->
-  ( Signal Dom50 (Unsigned 24)
-  , Signal Dom50 (Unsigned 1)
-  , Signal Dom50 (Unsigned 1)
+  "clk" ::: Clock Dom50 ->
+  "RST" ::: Reset Dom50 ->
+  "EN"  ::: Enable Dom50 ->
+  "DATAIN"  ::: Signal Dom50 (Unsigned 24) ->
+  "READYIN" ::: Signal Dom50 (Unsigned 1) ->
+  "VALIDIN" ::: Signal Dom50 (Unsigned 1) ->
+  ( "DATAOUT"  ::: Signal Dom50 (Unsigned 24)
+  , "READYOUT" ::: Signal Dom50 (Unsigned 1)
+  , "VALIDOUT" ::: Signal Dom50 (Unsigned 1)
   )
 topEntity = exposeClockResetEnable idEffect
 
